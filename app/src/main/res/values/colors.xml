@@ -1,0 +1,18 @@
+<resources>
+    <!-- Backgrounds -->
+    <color name="bg">#F5F1EA</color>
+    <color name="card">#FFFFFF</color>
+    <color name="border">#E8E3DA</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#1F2937</color>
+    <color name="textSecondary">#6B7280</color>
+
+    <!-- Brand Colors -->
+    <color name="primary">#6750A4</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="secondary">#03DAC6</color>
+
+    <!-- Buttons -->
+    <color name="button">#111827</color>
+</resources>

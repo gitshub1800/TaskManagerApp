@@ -1,0 +1,46 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/bg"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Title -->
+    <TextView
+        android:text="My Tasks 📋"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/textPrimary"
+        android:layout_marginBottom="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Add Button -->
+    <Button
+        android:id="@+id/btnAdd"
+        android:text="+ Add Task"
+        android:backgroundTint="@color/primary"
+        android:textColor="@color/onPrimary"
+        android:layout_height="52dp"
+        android:layout_width="match_parent"/>
+
+    <!-- Web Button -->
+    <Button
+        android:id="@+id/btnWeb"
+        android:text="🌐 Open Web"
+        android:backgroundTint="@color/secondary"
+        android:textColor="@android:color/black"
+        android:layout_marginTop="10dp"
+        android:layout_height="52dp"
+        android:layout_width="match_parent"/>
+
+    <!-- Task List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler"
+        android:layout_marginTop="16dp"
+        android:clipToPadding="false"
+        android:paddingBottom="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+</LinearLayout>
