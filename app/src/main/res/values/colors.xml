@@ -1,18 +1,19 @@
 <resources>
+
     <!-- Backgrounds -->
-    <color name="bg">#F5F1EA</color>
+    <color name="bg">#EEF2FF</color>        <!-- light bluish background -->
     <color name="card">#FFFFFF</color>
-    <color name="border">#E8E3DA</color>
+    <color name="border">#D1D5DB</color>
 
     <!-- Text -->
-    <color name="textPrimary">#1F2937</color>
-    <color name="textSecondary">#6B7280</color>
+    <color name="textPrimary">#111827</color>   <!-- darker text -->
+    <color name="textSecondary">#4B5563</color>
 
-    <!-- Brand Colors -->
-    <color name="primary">#6750A4</color>
+    <color name="primary">#2563EB</color>       <!-- blue -->
     <color name="onPrimary">#FFFFFF</color>
-    <color name="secondary">#03DAC6</color>
+    <color name="secondary">#F59E0B</color>     <!-- amber -->
 
     <!-- Buttons -->
-    <color name="button">#111827</color>
+    <color name="button">#1E3A8A</color>
+
 </resources>
